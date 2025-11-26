@@ -12,8 +12,8 @@ extern Drive chassis;
 
 
 // Your motors, sensors, etc. should go here.  Below are examples
-inline pros::MotorGroup intake({-7,8,9,10});  // Negative port will reverse the motor 
-inline pros::Motor exitM(10);
+inline pros::MotorGroup intake({-7,-8});  // Negative port will reverse the motor 
+inline pros::Motor exitM(-10);
 
 inline ez::Piston scraper('H');     
 inline ez::Piston switcher('G');
